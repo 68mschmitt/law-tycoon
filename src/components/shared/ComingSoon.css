@@ -1,0 +1,34 @@
+.coming-soon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-xxl);
+  text-align: center;
+  animation: fadeIn 0.3s ease;
+}
+
+.coming-soon__icon {
+  font-size: 48px;
+  color: var(--accent-gold);
+  margin-bottom: var(--space-lg);
+  animation: bounce 1s ease-in-out infinite;
+}
+
+.coming-soon__title {
+  font-size: var(--font-size-xl);
+  color: var(--accent-gold);
+  margin-bottom: var(--space-sm);
+  text-transform: uppercase;
+}
+
+.coming-soon__feature {
+  font-size: var(--font-size-md);
+  color: var(--text-primary);
+  margin-bottom: var(--space-md);
+}
+
+.coming-soon__desc {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}

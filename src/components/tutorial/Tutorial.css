@@ -1,0 +1,94 @@
+.tutorial-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.85);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease;
+}
+
+.tutorial-modal {
+  background-color: var(--bg-panel);
+  border: 4px solid var(--accent-gold);
+  box-shadow: 0 0 40px var(--accent-gold), var(--shadow-lg);
+  max-width: 500px;
+  width: 90%;
+  animation: slideInUp 0.3s ease;
+}
+
+.tutorial-modal__header {
+  background-color: var(--bg-dark);
+  padding: var(--space-sm) var(--space-md);
+  border-bottom: 2px solid var(--border-color);
+}
+
+.tutorial-modal__step {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+}
+
+.tutorial-modal__content {
+  padding: var(--space-xl);
+  text-align: center;
+}
+
+.tutorial-modal__title {
+  font-size: var(--font-size-lg);
+  color: var(--accent-gold);
+  margin-bottom: var(--space-md);
+  text-shadow: 2px 2px 0 var(--accent-gold-dark);
+}
+
+.tutorial-modal__desc {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.tutorial-modal__actions {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-xl);
+  border-top: 2px solid var(--border-color);
+  background-color: var(--bg-dark);
+}
+
+.tutorial-modal__progress {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: var(--space-md);
+}
+
+.tutorial-modal__dot {
+  width: 10px;
+  height: 10px;
+  background-color: var(--bg-dark);
+  border: 2px solid var(--border-color);
+}
+
+.tutorial-modal__dot--active {
+  background-color: var(--accent-gold);
+  border-color: var(--accent-gold);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.tutorial-modal__dot--completed {
+  background-color: var(--accent-green);
+  border-color: var(--accent-green);
+}
+
+/* Highlight effect for targeted elements */
+.tutorial-highlight {
+  position: absolute;
+  pointer-events: none;
+  border: 4px solid var(--accent-gold);
+  box-shadow: 0 0 20px var(--accent-gold);
+  animation: glow 2s ease-in-out infinite;
+}

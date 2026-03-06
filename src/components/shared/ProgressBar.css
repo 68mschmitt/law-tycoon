@@ -1,0 +1,82 @@
+.progress-bar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.progress-bar__label {
+  font-size: var(--font-size-xs);
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.progress-bar__track {
+  background-color: var(--bg-dark);
+  border: 2px solid var(--border-color);
+  overflow: hidden;
+}
+
+.progress-bar__fill {
+  height: 100%;
+  transition: width 0.3s ease;
+  image-rendering: pixelated;
+}
+
+.progress-bar__fill--success {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--accent-green) 0px,
+    var(--accent-green) 4px,
+    var(--accent-green-light) 4px,
+    var(--accent-green-light) 8px
+  );
+}
+
+.progress-bar__fill--warning {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--accent-orange) 0px,
+    var(--accent-orange) 4px,
+    #f39c12 4px,
+    #f39c12 8px
+  );
+}
+
+.progress-bar__fill--danger {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--accent-red) 0px,
+    var(--accent-red) 4px,
+    var(--accent-red-light) 4px,
+    var(--accent-red-light) 8px
+  );
+}
+
+.progress-bar__fill--default {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--accent-blue) 0px,
+    var(--accent-blue) 4px,
+    #5dade2 4px,
+    #5dade2 8px
+  );
+}
+
+.progress-bar__value {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+  text-align: right;
+}
+
+/* Sizes */
+.progress-bar--small .progress-bar__track {
+  height: 8px;
+}
+
+.progress-bar--medium .progress-bar__track {
+  height: 12px;
+}
+
+.progress-bar--large .progress-bar__track {
+  height: 16px;
+}

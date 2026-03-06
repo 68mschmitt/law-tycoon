@@ -1,0 +1,94 @@
+.timekeeping {
+  max-width: 900px;
+}
+
+.timekeeping__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.timekeeping__staff-group {
+  background-color: var(--bg-panel);
+  border: var(--border-width) solid var(--border-color);
+  padding: var(--space-md);
+}
+
+.timekeeping__staff-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding-bottom: var(--space-sm);
+  border-bottom: 2px solid var(--border-color);
+  margin-bottom: var(--space-md);
+}
+
+.timekeeping__staff-name {
+  font-size: var(--font-size-md);
+  color: var(--text-primary);
+}
+
+.timekeeping__staff-role {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}
+
+.timekeeping__total {
+  margin-left: auto;
+  font-size: var(--font-size-sm);
+  color: var(--accent-gold);
+}
+
+.timekeeping__entries {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.timekeeping__entry {
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  gap: var(--space-md);
+  align-items: center;
+  padding: var(--space-sm);
+  background-color: var(--bg-dark);
+  border: 1px solid var(--border-color);
+}
+
+.timekeeping__hours {
+  font-size: var(--font-size-sm);
+  color: var(--accent-blue);
+}
+
+.timekeeping__desc {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.timekeeping__entry-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.timekeeping__warnings {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.timekeeping__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--space-md);
+  border-top: 2px solid var(--border-color);
+}
+
+.timekeeping__legend {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+}

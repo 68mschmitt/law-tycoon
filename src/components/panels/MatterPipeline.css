@@ -1,0 +1,78 @@
+.matter-pipeline {
+  margin-bottom: var(--space-lg);
+  padding: var(--space-md);
+  background-color: var(--bg-dark);
+  border: 2px solid var(--border-color);
+  overflow-x: auto;
+}
+
+.matter-pipeline__track {
+  display: flex;
+  align-items: center;
+  min-width: max-content;
+}
+
+.matter-pipeline__phase {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.matter-pipeline__dot {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-md);
+  border: 2px solid var(--border-color);
+  background-color: var(--bg-panel);
+  transition: all 0.2s ease;
+}
+
+.matter-pipeline__label {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.matter-pipeline__connector {
+  width: 30px;
+  height: 2px;
+  background-color: var(--border-color);
+  margin: 0 var(--space-xs);
+  margin-bottom: 18px; /* Offset for label */
+}
+
+/* States */
+.matter-pipeline__phase--completed .matter-pipeline__dot {
+  background-color: var(--accent-green);
+  border-color: var(--accent-green);
+  color: var(--text-dark);
+}
+
+.matter-pipeline__phase--completed .matter-pipeline__label {
+  color: var(--accent-green);
+}
+
+.matter-pipeline__phase--current .matter-pipeline__dot {
+  background-color: var(--accent-gold);
+  border-color: var(--accent-gold);
+  color: var(--text-dark);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.matter-pipeline__phase--current .matter-pipeline__label {
+  color: var(--accent-gold);
+}
+
+.matter-pipeline__phase--pending .matter-pipeline__dot {
+  background-color: var(--bg-dark);
+  border-color: var(--border-color);
+  color: var(--text-muted);
+}
+
+.matter-pipeline__connector--completed {
+  background-color: var(--accent-green);
+}

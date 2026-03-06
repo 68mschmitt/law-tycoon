@@ -1,0 +1,125 @@
+.bottompanel {
+  display: flex;
+  gap: var(--space-lg);
+  padding: var(--space-md) var(--space-lg);
+  background-color: var(--bg-panel);
+  border-top: var(--border-width) solid var(--border-color);
+  overflow-x: auto;
+}
+
+.bottompanel__empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.bottompanel__section {
+  flex: 1;
+  min-width: 200px;
+}
+
+.bottompanel__title {
+  font-size: var(--font-size-xs);
+  color: var(--accent-gold);
+  margin-bottom: var(--space-sm);
+  text-transform: uppercase;
+}
+
+.bottompanel__divider {
+  width: 2px;
+  background-color: var(--border-color);
+}
+
+.bottompanel__matter-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: var(--space-xs);
+}
+
+.bottompanel__client {
+  font-size: var(--font-size-md);
+  color: var(--text-primary);
+}
+
+.bottompanel__versus {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.bottompanel__meta {
+  display: flex;
+  gap: var(--space-md);
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+}
+
+.bottompanel__phase {
+  color: var(--accent-blue);
+}
+
+.bottompanel__team {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.bottompanel__member {
+  display: grid;
+  grid-template-columns: 80px 60px 1fr;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.bottompanel__member-role {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+}
+
+.bottompanel__member-name {
+  font-size: var(--font-size-sm);
+  color: var(--text-primary);
+}
+
+.bottompanel__stress-bar {
+  height: 8px;
+  background-color: var(--bg-dark);
+  border: 1px solid var(--border-color);
+}
+
+.bottompanel__stress-fill {
+  height: 100%;
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.bottompanel__financials {
+  display: flex;
+  gap: var(--space-lg);
+}
+
+.bottompanel__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.bottompanel__stat-label {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+}
+
+.bottompanel__stat-value {
+  font-size: var(--font-size-sm);
+  color: var(--text-primary);
+}
+
+.bottompanel__stat-value.text-gold {
+  color: var(--accent-gold);
+}
+
+.bottompanel__stat-value.text-red {
+  color: var(--accent-red);
+}

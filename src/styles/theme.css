@@ -1,0 +1,104 @@
+:root {
+  /* Colors */
+  --bg-darkest: #0d0d1a;
+  --bg-dark: #1a1a2e;
+  --bg-panel: #16213e;
+  --bg-panel-light: #1f2f4d;
+  --border-color: #2d4a6f;
+  --border-highlight: #4a6fa5;
+  
+  --accent-gold: #f1c40f;
+  --accent-gold-dark: #c9a30a;
+  --accent-green: #27ae60;
+  --accent-green-light: #2ecc71;
+  --accent-red: #e74c3c;
+  --accent-red-light: #ff6b5b;
+  --accent-blue: #3498db;
+  --accent-orange: #e67e22;
+  --accent-purple: #9b59b6;
+  
+  --text-primary: #ecf0f1;
+  --text-secondary: #bdc3c7;
+  --text-muted: #7f8c8d;
+  --text-dark: #1a1a2e;
+  
+  /* Typography */
+  --font-pixel: 'Press Start 2P', monospace;
+  --font-size-xs: 6px;
+  --font-size-sm: 8px;
+  --font-size-md: 10px;
+  --font-size-lg: 12px;
+  --font-size-xl: 14px;
+  --font-size-xxl: 16px;
+  
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-xxl: 32px;
+  
+  /* Borders */
+  --border-width: 3px;
+  --border-radius: 0px;
+  
+  /* Shadows (pixel style) */
+  --shadow-sm: 2px 2px 0px rgba(0, 0, 0, 0.5);
+  --shadow-md: 4px 4px 0px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 6px 6px 0px rgba(0, 0, 0, 0.5);
+  
+  /* Layout */
+  --topbar-height: 60px;
+  --leftpanel-width: 200px;
+  --bottompanel-height: 180px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-pixel);
+  font-size: var(--font-size-md);
+  background-color: var(--bg-darkest);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: unset;
+  image-rendering: pixelated;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+  border: var(--border-width) solid var(--border-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-panel-light);
+  border: var(--border-width) solid var(--border-color);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-highlight);
+}
+
+/* Selection */
+::selection {
+  background: var(--accent-gold);
+  color: var(--text-dark);
+}

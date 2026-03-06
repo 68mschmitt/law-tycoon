@@ -1,0 +1,111 @@
+.recruiting-panel {
+  max-width: 900px;
+}
+
+.recruiting-panel__budget {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background-color: var(--bg-panel);
+  border: var(--border-width) solid var(--border-color);
+  margin-bottom: var(--space-lg);
+}
+
+.recruiting-panel__budget-label {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}
+
+.recruiting-panel__budget-value {
+  font-size: var(--font-size-lg);
+  color: var(--accent-green-light);
+}
+
+.recruiting-panel__empty {
+  padding: var(--space-xxl);
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.recruiting-panel__candidates {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-md);
+}
+
+.recruiting-panel__card {
+  background-color: var(--bg-panel);
+  border: var(--border-width) solid var(--border-color);
+  padding: var(--space-md);
+  transition: all 0.1s ease;
+}
+
+.recruiting-panel__card:hover {
+  border-color: var(--border-highlight);
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.recruiting-panel__card-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.recruiting-panel__number {
+  font-size: var(--font-size-md);
+  color: var(--accent-gold);
+}
+
+.recruiting-panel__name {
+  font-size: var(--font-size-md);
+  color: var(--text-primary);
+  flex: 1;
+}
+
+.recruiting-panel__school {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-md);
+}
+
+.recruiting-panel__stats {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.recruiting-panel__spec {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+  padding: var(--space-xs) var(--space-sm);
+  background-color: var(--bg-dark);
+  margin-bottom: var(--space-md);
+}
+
+.recruiting-panel__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--border-color);
+}
+
+.recruiting-panel__salary {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}
+
+.recruiting-panel__salary .text-gold { color: var(--accent-gold); }
+.recruiting-panel__salary .text-blue { color: var(--accent-blue); }
+.recruiting-panel__salary .text-green { color: var(--accent-green); }
+
+.recruiting-panel__bonus {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+  margin-top: var(--space-sm);
+  text-align: right;
+}

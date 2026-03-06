@@ -1,0 +1,10 @@
+.main-view {
+  background-color: var(--bg-dark);
+  overflow-y: auto;
+  padding: var(--space-lg);
+  animation: fadeIn 0.2s ease;
+}
+
+.main-view > * {
+  animation: slideInUp 0.2s ease;
+}

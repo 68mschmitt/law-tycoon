@@ -1,0 +1,25 @@
+/* App-specific styles */
+.app-container {
+  display: grid;
+  grid-template-rows: var(--topbar-height) 1fr var(--bottompanel-height);
+  grid-template-columns: var(--leftpanel-width) 1fr;
+  grid-template-areas:
+    "topbar topbar"
+    "leftpanel main"
+    "bottompanel bottompanel";
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--bg-darkest);
+  overflow: hidden;
+}
+
+/* Panel header styling */
+.panel-header {
+  font-size: var(--font-size-lg);
+  color: var(--accent-gold);
+  padding: var(--space-md) 0;
+  margin-bottom: var(--space-md);
+  border-bottom: 2px solid var(--border-color);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
