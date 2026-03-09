@@ -119,6 +119,7 @@ export type GameSpeed = 0 | 1 | 2 | 3;
 
 export type PanelType = 
   | 'intake'
+  | 'intake-demo'
   | 'matters'
   | 'conflicts'
   | 'calendar'
@@ -133,4 +134,101 @@ export interface TutorialStep {
   description: string;
   highlightSelector?: string;
   position: 'center' | 'top' | 'bottom' | 'left' | 'right';
+}
+
+// Demo Mode Types
+
+export type DemoPhase = 'guided' | 'supported' | 'independent';
+export type DemoAction = 'accept' | 'decline' | 'waive' | 'override';
+export type FeedbackOutcome = 'good' | 'bad' | 'missed' | 'warning' | 'neutral';
+
+export interface FeedbackDetail {
+  label: string;
+  value: string;
+  bar?: number; // Optional progress bar percentage
+}
+
+export interface FeedbackText {
+  title: string;
+  outcome: FeedbackOutcome;
+  message: string;
+  details: FeedbackDetail[];
+  tip: string;
+}
+
+export interface DemoClientHint {
+  positives: string[];
+  concerns: string[];
+  verdict: string;
+}
+
+export interface DemoConflictDetails {
+  conflictingParty: string;
+  reason: string;
+  isWaivable: boolean;
+}
+
+export interface DemoClient extends Client {
+  teachingPurpose: string;
+  correctAnswer: DemoAction;
+  phase: DemoPhase;
+  redFlags: string[];
+  hiddenAttributes: {
+    caseStrength: number;
+    paymentReliability: 'low' | 'medium' | 'high';
+    complexity: 'low' | 'medium' | 'high' | 'very-high';
+    reputationImpact: number;
+    effectiveValue?: number; // For cases where actual value differs from estimated
+  };
+  hint?: DemoClientHint;
+  hasConflict?: boolean;
+  conflictDetails?: DemoConflictDetails;
+  feedbackText: {
+    accept: FeedbackText;
+    decline: FeedbackText;
+    waive?: FeedbackText;
+  };
+  points: {
+    accept: number;
+    decline: number;
+    waive?: number;
+  };
+}
+
+export interface DemoTutorialStep {
+  id: string;
+  clientId: string;
+  step: number;
+  title: string;
+  description: string;
+  bullets?: string[];
+  position: 'center' | 'top' | 'bottom' | 'left' | 'right';
+  highlightSelector?: string;
+  blocking: boolean;
+  forceAction?: DemoAction;
+  triggeredBy?: string;
+  buttonText: string;
+}
+
+export interface DemoDecision {
+  clientId: string;
+  clientName: string;
+  action: DemoAction;
+  points: number;
+  wasCorrect: boolean;
+  hintsUsed: number;
+}
+
+export interface DemoState {
+  isActive: boolean;
+  currentClientIndex: number;
+  currentTutorialStep: number | null;
+  score: number;
+  hintsUsed: number;
+  decisions: DemoDecision[];
+  showingFeedback: boolean;
+  currentFeedback: FeedbackText | null;
+  showingHint: boolean;
+  showingConflict: boolean;
+  isComplete: boolean;
 }

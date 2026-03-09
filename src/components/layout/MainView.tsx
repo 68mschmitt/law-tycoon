@@ -7,6 +7,7 @@ import { BillingScreen } from '../panels/BillingScreen';
 import { CalendarPanel } from '../panels/CalendarPanel';
 import { RecruitingPanel } from '../panels/RecruitingPanel';
 import { CompliancePanel } from '../panels/CompliancePanel';
+import { IntakeDemo } from '../demo';
 import './MainView.css';
 
 export const MainView: React.FC = () => {
@@ -16,6 +17,8 @@ export const MainView: React.FC = () => {
     switch (activePanel) {
       case 'intake':
         return <IntakePanel />;
+      case 'intake-demo':
+        return <IntakeDemo />;
       case 'matters':
         return <MatterDetail />;
       case 'timekeeping':

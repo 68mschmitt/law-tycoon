@@ -10,6 +10,7 @@ interface NavItem {
 }
 
 const navItems: NavItem[] = [
+  { id: 'intake-demo', label: 'DEMO', icon: '>' },
   { id: 'intake', label: 'INTAKE', icon: '+' },
   { id: 'matters', label: 'MATTERS', icon: '#' },
   { id: 'timekeeping', label: 'TIME', icon: '@' },
